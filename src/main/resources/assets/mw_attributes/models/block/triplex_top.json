@@ -1,0 +1,6 @@
+{
+  "loader": "forge:obj",
+  "model": "mw_attributes:models/block/triplex_top.obj",
+  "flip-v": true,
+  "detectCullableFaces": false
+}
